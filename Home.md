@@ -1,4 +1,9 @@
-Welcome to the content-management-sdk-net wiki!
+Welcome to the Kentico Cloud Content Management .NET SDK documentation. 
+
+## Table of Contents
+
+* [**Release & version management**](Release-&-version-management)
+
 
 ***
 
