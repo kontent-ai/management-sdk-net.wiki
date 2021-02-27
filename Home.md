@@ -15,4 +15,4 @@ Welcome to the Kentico Kontent Management .NET SDK documentation.
 * [API Reference](https://docs.kontent.ai/reference/kentico-kontent-apis-overview)
 
 ## Product roadmap
-* [Kentico Kontent Roadmap](https://portal.productboard.com/kontent)
+* [Kentico Kontent Roadmap](https://kontent.ai/roadmap)
