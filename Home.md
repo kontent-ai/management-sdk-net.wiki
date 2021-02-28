@@ -2,7 +2,7 @@ Welcome to the Kentico Kontent Management .NET SDK documentation.
 
 ## Table of Contents
 
-* [**Release & version management**](Release-&-version-management)
+* [**Release & version management**](https://github.com/Kentico/Home/wiki/Release-&-version-management-of-.NET-projects)
   * [Kentico's best practices for .csproj files](https://github.com/Kentico/Home/wiki/Kentico's-best-practices-for-.csproj-files)
 
 ***
