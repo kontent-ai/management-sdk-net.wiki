@@ -8,11 +8,11 @@ Welcome to the Kentico Kontent Management .NET SDK documentation.
 ***
 
 ## Blog
-* [Kentico Kontent blog](https://kontent.ai/blog)
+* [Kontent blog](https://kontent.ai/blog)
 
 ## Documentation
-* [Kentico Kontent Docs](https://docs.kontent.ai/)
+* [Kontent Docs](https://docs.kontent.ai/)
 * [API Reference](https://docs.kontent.ai/reference/kentico-kontent-apis-overview)
 
 ## Product roadmap
-* [Kentico Kontent Roadmap](https://kontent.ai/roadmap)
+* [Kontent Roadmap](https://kontent.ai/roadmap)
